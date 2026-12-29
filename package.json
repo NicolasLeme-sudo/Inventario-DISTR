@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Inventário do picking da DISTR: regra de negócio (ingest.js) e tela (index.html).",
-  "scripts": { "teste": "node testes-ingest.js" },
-  "dependencies": { "adm-zip": "0.5.16" }
+  "scripts": {
+    "teste": "node testes-ingest.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.7.2"
+  }
 }
